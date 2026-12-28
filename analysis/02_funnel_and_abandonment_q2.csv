@@ -1,0 +1,11 @@
+entry_main_category,sessions,cart_sessions,purchase_sessions,session_to_cart_pct,session_to_purchase_pct,cart_abandonment_pct,gross_revenue
+computers,147640,19415,10845,13.15,7.35,51.98,3719866.99
+uncategorized,146153,8207,5029,5.62,3.44,48.06,505067.52
+electronics,102137,7565,4639,7.41,4.54,48.05,451205.72
+stationery,26474,2439,1709,9.21,6.46,41.08,112953.04
+appliances,25061,1004,613,4.01,2.45,47.61,103914.90
+auto,19332,1241,716,6.42,3.70,50.68,114408.71
+construction,17275,1112,629,6.44,3.64,51.71,105850.72
+furniture,2131,143,87,6.71,4.08,53.85,2871.51
+country_yard,1804,38,18,2.11,1.00,57.89,4370.03
+accessories,1274,57,36,4.47,2.83,45.61,2051.90

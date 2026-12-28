@@ -1,0 +1,16 @@
+main_category,category_rank,product_id,brand,units_sold,product_revenue
+auto,1,4099764,pioneer,180,22802.40
+auto,2,4100427,kenwood,68,7130.48
+auto,3,4085921,navitel,58,4366.82
+computers,1,4099645,gigabyte,564,165156.12
+computers,2,1821813,unbranded,538,213844.24
+computers,3,3791351,amd,423,86414.67
+construction,1,3536857,unbranded,56,670.88
+construction,2,564619,unbranded,45,3085.65
+construction,3,743182,kada,41,2668.28
+electronics,1,3829355,unbranded,543,17495.46
+electronics,2,1821557,sirius,121,1958.99
+electronics,3,3632668,unbranded,116,3995.04
+stationery,1,3642540,hp,345,9035.55
+stationery,2,1785245,canon,207,8923.77
+stationery,3,471387,nv-print,110,1524.60

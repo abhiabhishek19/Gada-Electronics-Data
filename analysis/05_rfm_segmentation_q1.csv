@@ -1,0 +1,6 @@
+rfm_segment,buyer_count,buyer_share_pct,total_revenue,revenue_share_pct,avg_ltv,avg_orders,avg_recency_days
+1. Champions,2974,13.96,2076082.98,40.51,698.08,1.51,30.9
+2. Loyal Buyers,5297,24.86,1223867.23,23.88,231.05,1.27,91.8
+3. Recent / Promising,5440,25.54,1131103.82,22.07,207.92,1.00,32.1
+4. At-Risk High Spend,1181,5.54,301900.50,5.89,255.63,1.00,90.0
+5. Hibernating / One-Time,6412,30.10,392159.39,7.65,61.16,1.02,104.3

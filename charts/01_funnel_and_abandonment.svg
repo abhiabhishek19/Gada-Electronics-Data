@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" font-family="Arial, Helvetica, sans-serif">
+  <rect x="0" y="0" width="960" height="440" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="32" y="40" font-size="20" font-weight="700" fill="#0f172a">E-Commerce Conversion Funnel &amp; Price-Tier Cart Abandonment</text>
+  <text x="32" y="63" font-size="13" fill="#475569">490,398 Valid Sessions | Overall View-to-Purchase: 4.98% | Cart Abandonment: 49.69%</text>
+  <line x1="32" y1="78" x2="928" y2="78" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="32" y="108" font-size="15" font-weight="700" fill="#1e293b">A. Session Conversion Funnel</text>
+  <text x="32" y="153" font-size="13" font-weight="600" fill="#0f172a">Product Views</text>
+  <text x="32" y="171" font-size="11.5" fill="#64748b">100.0% of view sessions</text>
+  <rect x="32" y="179" width="330" height="24" rx="5" fill="#f1f5f9"/>
+  <rect x="32" y="179" width="330" height="24" rx="5" fill="#1d4ed8"/>
+  <text x="370" y="195" font-size="12.5" font-weight="700" fill="#0f172a">488,360</text>
+  <text x="32" y="245" font-size="13" font-weight="600" fill="#0f172a">Added to Cart</text>
+  <text x="32" y="263" font-size="11.5" fill="#64748b">8.45% View-to-Cart</text>
+  <rect x="32" y="271" width="330" height="24" rx="5" fill="#f1f5f9"/>
+  <rect x="32" y="271" width="27" height="24" rx="5" fill="#0284c7"/>
+  <text x="67" y="287" font-size="12.5" font-weight="700" fill="#0f172a">41,270</text>
+  <text x="32" y="337" font-size="13" font-weight="600" fill="#0f172a">Completed Purchase</text>
+  <text x="32" y="355" font-size="11.5" fill="#64748b">4.98% View-to-Purchase</text>
+  <rect x="32" y="363" width="330" height="24" rx="5" fill="#f1f5f9"/>
+  <rect x="32" y="363" width="24" height="24" rx="5" fill="#059669"/>
+  <text x="64" y="379" font-size="12.5" font-weight="700" fill="#0f172a">24,344</text>
+  <line x1="475" y1="95" x2="475" y2="410" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="505" y="108" font-size="15" font-weight="700" fill="#1e293b">B. Cart Abandonment Rate by Price Tier</text>
+  <text x="505" y="126" font-size="11.5" fill="#64748b">Chi-Square = 302.44 (p = 2.94e-65) — sharp spike above $100</text>
+  <text x="505" y="167" font-size="12" font-weight="600" fill="#0f172a">Budget (&lt;$25)</text>
+  <text x="505" y="184" font-size="11" fill="#64748b">AOV: $27.62 | Carts: 8,833</text>
+  <rect x="675" y="158" width="200" height="24" rx="5" fill="#f1f5f9"/>
+  <rect x="675" y="158" width="128" height="24" rx="5" fill="#f59e0b"/>
+  <text x="811" y="174" font-size="12.5" font-weight="700" fill="#0f172a">45.06%</text>
+  <text x="505" y="232" font-size="12" font-weight="600" fill="#0f172a">Mid-Range ($25-$99)</text>
+  <text x="505" y="249" font-size="11" fill="#64748b">AOV: $86.75 | Carts: 13,981</text>
+  <rect x="675" y="223" width="200" height="24" rx="5" fill="#f1f5f9"/>
+  <rect x="675" y="223" width="134" height="24" rx="5" fill="#f59e0b"/>
+  <text x="817" y="239" font-size="12.5" font-weight="700" fill="#0f172a">46.93%</text>
+  <text x="505" y="297" font-size="12" font-weight="600" fill="#0f172a">Upper-Mid ($100-$299)</text>
+  <text x="505" y="314" font-size="11" fill="#64748b">AOV: $297.90 | Carts: 11,374</text>
+  <rect x="675" y="288" width="200" height="24" rx="5" fill="#f1f5f9"/>
+  <rect x="675" y="288" width="148" height="24" rx="5" fill="#dc2626"/>
+  <text x="831" y="304" font-size="12.5" font-weight="700" fill="#0f172a">52.02%</text>
+  <text x="505" y="362" font-size="12" font-weight="600" fill="#0f172a">Premium ($300+)</text>
+  <text x="505" y="379" font-size="11" fill="#64748b">AOV: $655.09 | Carts: 7,082</text>
+  <rect x="675" y="353" width="200" height="24" rx="5" fill="#f1f5f9"/>
+  <rect x="675" y="353" width="163" height="24" rx="5" fill="#dc2626"/>
+  <text x="846" y="369" font-size="12.5" font-weight="700" fill="#0f172a">57.19%</text>
+</svg>

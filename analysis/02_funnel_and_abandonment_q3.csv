@@ -1,0 +1,5 @@
+entry_price_tier,sessions,cart_sessions,purchase_sessions,session_to_purchase_pct,cart_abandonment_pct,avg_order_value
+Mid-Range ($25-$99),186533,13981,8742,4.69,46.93,86.75
+Budget (<$25),133397,8833,5717,4.29,45.06,27.62
+Upper-Mid ($100-$299),109449,11374,6346,5.80,52.02,297.90
+Premium ($300+),61019,7082,3539,5.80,57.19,655.09

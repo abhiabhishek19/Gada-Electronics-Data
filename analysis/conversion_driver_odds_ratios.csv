@@ -1,0 +1,8 @@
+feature,log_odds,std_error,odds_ratio,or_ci_low,or_ci_high,z_stat,p_value,model_roc_auc
+Multi-View Session (2+ Views),1.4810,0.0138,4.397,4.280,4.518,107.05,0.00e+00,0.7577
+Repeat Visitor (2+ Sessions),0.9166,0.0138,2.501,2.434,2.569,66.65,0.00e+00,0.7577
+Computers Category Entry,0.3832,0.0159,1.467,1.422,1.513,24.18,0.00e+00,0.7577
+Has Categorized Taxonomy,0.2669,0.0188,1.306,1.259,1.355,14.18,0.00e+00,0.7577
+Weekend Session,-0.0213,0.0153,0.979,0.950,1.009,-1.39,1.65e-01,0.7577
+High-Ticket Entry ($100+),-0.0676,0.0149,0.935,0.908,0.962,-4.52,6.11e-06,0.7577
+Has Branded Product,-0.1737,0.0168,0.841,0.813,0.869,-10.36,0.00e+00,0.7577

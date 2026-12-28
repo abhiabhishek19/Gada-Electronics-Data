@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" font-family="Arial, Helvetica, sans-serif">
+  <rect x="0" y="0" width="960" height="420" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="32" y="40" font-size="20" font-weight="700" fill="#0f172a">Monthly User Acquisition &amp; Active Retention Matrix (Month 0 – Month 5)</text>
+  <text x="32" y="63" font-size="13" fill="#475569">406,801 Users Acquired Sep 2020 – Feb 2021 | Steep Month-1 Decay Highlights Lifecycle Re-Engagement Opportunity</text>
+  <line x1="32" y1="78" x2="928" y2="78" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="36" y="108" text-anchor="start" font-size="12.5" font-weight="700" fill="#334155">Cohort</text>
+  <text x="182" y="108" text-anchor="middle" font-size="12.5" font-weight="700" fill="#334155">New Users</text>
+  <text x="296" y="108" text-anchor="middle" font-size="12.5" font-weight="700" fill="#334155">Month 0</text>
+  <text x="406" y="108" text-anchor="middle" font-size="12.5" font-weight="700" fill="#334155">Month 1</text>
+  <text x="516" y="108" text-anchor="middle" font-size="12.5" font-weight="700" fill="#334155">Month 2</text>
+  <text x="626" y="108" text-anchor="middle" font-size="12.5" font-weight="700" fill="#334155">Month 3</text>
+  <text x="736" y="108" text-anchor="middle" font-size="12.5" font-weight="700" fill="#334155">Month 4</text>
+  <text x="846" y="108" text-anchor="middle" font-size="12.5" font-weight="700" fill="#334155">Month 5</text>
+  <text x="36" y="147" font-size="13" font-weight="700" fill="#0f172a">2020-09</text>
+  <text x="182" y="147" text-anchor="middle" font-size="12.5" fill="#334155">14,960</text>
+  <rect x="245" y="124" width="102" height="34" rx="5" fill="#1e3a8a"/>
+  <text x="296" y="146" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">100.00%</text>
+  <rect x="355" y="124" width="102" height="34" rx="5" fill="#1d4ed8"/>
+  <text x="406" y="146" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">6.32%</text>
+  <rect x="465" y="124" width="102" height="34" rx="5" fill="#93c5fd"/>
+  <text x="516" y="146" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0f172a">1.74%</text>
+  <rect x="575" y="124" width="102" height="34" rx="5" fill="#93c5fd"/>
+  <text x="626" y="146" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0f172a">0.78%</text>
+  <rect x="685" y="124" width="102" height="34" rx="5" fill="#dbeafe"/>
+  <text x="736" y="146" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e3a8a">0.62%</text>
+  <rect x="795" y="124" width="102" height="34" rx="5" fill="#dbeafe"/>
+  <text x="846" y="146" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e3a8a">0.47%</text>
+  <text x="36" y="191" font-size="13" font-weight="700" fill="#0f172a">2020-10</text>
+  <text x="182" y="191" text-anchor="middle" font-size="12.5" fill="#334155">83,169</text>
+  <rect x="245" y="168" width="102" height="34" rx="5" fill="#1e3a8a"/>
+  <text x="296" y="190" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">100.00%</text>
+  <rect x="355" y="168" width="102" height="34" rx="5" fill="#3b82f6"/>
+  <text x="406" y="190" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">2.68%</text>
+  <rect x="465" y="168" width="102" height="34" rx="5" fill="#93c5fd"/>
+  <text x="516" y="190" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0f172a">0.82%</text>
+  <rect x="575" y="168" width="102" height="34" rx="5" fill="#dbeafe"/>
+  <text x="626" y="190" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e3a8a">0.53%</text>
+  <rect x="685" y="168" width="102" height="34" rx="5" fill="#dbeafe"/>
+  <text x="736" y="190" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e3a8a">0.34%</text>
+  <rect x="795" y="168" width="102" height="34" rx="5" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="846" y="190" text-anchor="middle" font-size="12" fill="#94a3b8">—</text>
+  <text x="36" y="235" font-size="13" font-weight="700" fill="#0f172a">2020-11</text>
+  <text x="182" y="235" text-anchor="middle" font-size="12.5" fill="#334155">90,134</text>
+  <rect x="245" y="212" width="102" height="34" rx="5" fill="#1e3a8a"/>
+  <text x="296" y="234" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">100.00%</text>
+  <rect x="355" y="212" width="102" height="34" rx="5" fill="#3b82f6"/>
+  <text x="406" y="234" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">2.05%</text>
+  <rect x="465" y="212" width="102" height="34" rx="5" fill="#93c5fd"/>
+  <text x="516" y="234" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0f172a">0.87%</text>
+  <rect x="575" y="212" width="102" height="34" rx="5" fill="#dbeafe"/>
+  <text x="626" y="234" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e3a8a">0.62%</text>
+  <rect x="685" y="212" width="102" height="34" rx="5" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="736" y="234" text-anchor="middle" font-size="12" fill="#94a3b8">—</text>
+  <rect x="795" y="212" width="102" height="34" rx="5" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="846" y="234" text-anchor="middle" font-size="12" fill="#94a3b8">—</text>
+  <text x="36" y="279" font-size="13" font-weight="700" fill="#0f172a">2020-12</text>
+  <text x="182" y="279" text-anchor="middle" font-size="12.5" fill="#334155">69,729</text>
+  <rect x="245" y="256" width="102" height="34" rx="5" fill="#1e3a8a"/>
+  <text x="296" y="278" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">100.00%</text>
+  <rect x="355" y="256" width="102" height="34" rx="5" fill="#3b82f6"/>
+  <text x="406" y="278" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">2.36%</text>
+  <rect x="465" y="256" width="102" height="34" rx="5" fill="#93c5fd"/>
+  <text x="516" y="278" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0f172a">1.02%</text>
+  <rect x="575" y="256" width="102" height="34" rx="5" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="626" y="278" text-anchor="middle" font-size="12" fill="#94a3b8">—</text>
+  <rect x="685" y="256" width="102" height="34" rx="5" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="736" y="278" text-anchor="middle" font-size="12" fill="#94a3b8">—</text>
+  <rect x="795" y="256" width="102" height="34" rx="5" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="846" y="278" text-anchor="middle" font-size="12" fill="#94a3b8">—</text>
+  <text x="36" y="323" font-size="13" font-weight="700" fill="#0f172a">2021-01</text>
+  <text x="182" y="323" text-anchor="middle" font-size="12.5" fill="#334155">77,970</text>
+  <rect x="245" y="300" width="102" height="34" rx="5" fill="#1e3a8a"/>
+  <text x="296" y="322" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">100.00%</text>
+  <rect x="355" y="300" width="102" height="34" rx="5" fill="#3b82f6"/>
+  <text x="406" y="322" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">2.76%</text>
+  <rect x="465" y="300" width="102" height="34" rx="5" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="516" y="322" text-anchor="middle" font-size="12" fill="#94a3b8">—</text>
+  <rect x="575" y="300" width="102" height="34" rx="5" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="626" y="322" text-anchor="middle" font-size="12" fill="#94a3b8">—</text>
+  <rect x="685" y="300" width="102" height="34" rx="5" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="736" y="322" text-anchor="middle" font-size="12" fill="#94a3b8">—</text>
+  <rect x="795" y="300" width="102" height="34" rx="5" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="846" y="322" text-anchor="middle" font-size="12" fill="#94a3b8">—</text>
+  <text x="36" y="367" font-size="13" font-weight="700" fill="#0f172a">2021-02</text>
+  <text x="182" y="367" text-anchor="middle" font-size="12.5" fill="#334155">70,839</text>
+  <rect x="245" y="344" width="102" height="34" rx="5" fill="#1e3a8a"/>
+  <text x="296" y="366" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">100.00%</text>
+  <rect x="355" y="344" width="102" height="34" rx="5" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="406" y="366" text-anchor="middle" font-size="12" fill="#94a3b8">—</text>
+  <rect x="465" y="344" width="102" height="34" rx="5" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="516" y="366" text-anchor="middle" font-size="12" fill="#94a3b8">—</text>
+  <rect x="575" y="344" width="102" height="34" rx="5" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="626" y="366" text-anchor="middle" font-size="12" fill="#94a3b8">—</text>
+  <rect x="685" y="344" width="102" height="34" rx="5" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="736" y="366" text-anchor="middle" font-size="12" fill="#94a3b8">—</text>
+  <rect x="795" y="344" width="102" height="34" rx="5" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="846" y="366" text-anchor="middle" font-size="12" fill="#94a3b8">—</text>
+</svg>
